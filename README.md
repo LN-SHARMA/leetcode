@@ -428,12 +428,14 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Depth-First Search
 |  |
 | ------- |
+| [0101-symmetric-tree](https://github.com/LN-SHARMA/leetcode/tree/master/0101-symmetric-tree) |
 | [0133-clone-graph](https://github.com/LN-SHARMA/leetcode/tree/master/0133-clone-graph) |
 | [0430-flatten-a-multilevel-doubly-linked-list](https://github.com/LN-SHARMA/leetcode/tree/master/0430-flatten-a-multilevel-doubly-linked-list) |
 | [1992-find-all-groups-of-farmland](https://github.com/LN-SHARMA/leetcode/tree/master/1992-find-all-groups-of-farmland) |
 ## Breadth-First Search
 |  |
 | ------- |
+| [0101-symmetric-tree](https://github.com/LN-SHARMA/leetcode/tree/master/0101-symmetric-tree) |
 | [0133-clone-graph](https://github.com/LN-SHARMA/leetcode/tree/master/0133-clone-graph) |
 | [1992-find-all-groups-of-farmland](https://github.com/LN-SHARMA/leetcode/tree/master/1992-find-all-groups-of-farmland) |
 ## Graph Theory
@@ -515,4 +517,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0225-implement-stack-using-queues](https://github.com/LN-SHARMA/leetcode/tree/master/0225-implement-stack-using-queues) |
+## Tree
+|  |
+| ------- |
+| [0101-symmetric-tree](https://github.com/LN-SHARMA/leetcode/tree/master/0101-symmetric-tree) |
+## Binary Tree
+|  |
+| ------- |
+| [0101-symmetric-tree](https://github.com/LN-SHARMA/leetcode/tree/master/0101-symmetric-tree) |
 <!---LeetCode Topics End-->
